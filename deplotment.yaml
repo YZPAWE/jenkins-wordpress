@@ -27,6 +27,7 @@ spec:
               valueFrom:
                 secretKeyRef:
                   name: wordpress-secret
+                  key: WORDPRESS_DB_USER 
             - name: WORDPRESS_DB_PASSWORD
               valueFrom:
                 secretKeyRef:
